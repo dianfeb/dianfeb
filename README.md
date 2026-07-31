@@ -48,6 +48,13 @@
 </div>
 
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dianfeb&theme=react-dark&hide_border=true&bg_color=00000000&color=F72585&line=FB8500&point=4CC9F0" width="90%" />
+</p>
+
+</div>
+
+
 ### 📫 Hubungi Saya
 
 <div align="center">
