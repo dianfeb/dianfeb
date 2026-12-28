@@ -1,9 +1,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Halo,%20Saya%20Dian%20Febrianto%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=Junior%20Developer%20%7C&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Halo,%20Saya%20Dian%20Febrianto%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=Junior%20Developer%20%7C&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&width=600&lines=PHP+Developer+%7C+Laravel+%26+Phalcon;" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&width=600&lines=PHP+Developer+%7C;" alt="Typing SVG" />
 
 </div>
 
